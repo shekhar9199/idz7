@@ -1,0 +1,7 @@
+Move earning history from inline card to separate modal
+
+- Removed inline earning history list from Total Earnings card
+- Receipt icon now opens a full-screen modal with all earning history
+- Modal shows scrollable list with all entries (no 5-item cap)
+- Empty state shown when no earnings exist
+- Total Earnings card stays clean with just summary + breakdown

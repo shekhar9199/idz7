@@ -1,0 +1,55 @@
+diff --git a/node_modules/react-native/Libraries/ReactPrivate/ReactNativePrivateInitializeCore.js b/node_modules/react-native/Libraries/ReactPrivate/ReactNativePrivateInitializeCore.js
+new file mode 100644
+--- /dev/null
++++ b/node_modules/react-native/Libraries/ReactPrivate/ReactNativePrivateInitializeCore.js
+@@ -0,0 +1,12 @@
++/**
++ * Copyright (c) Meta Platforms, Inc. and affiliates.
++ *
++ * This source code is licensed under the MIT license found in the
++ * LICENSE file in the root directory of this source tree.
++ *
++ * Compatibility shim for react-native 0.81+ which removed this file.
++ */
++
++'use strict';
++
++// This file is intentionally empty - initialization is handled elsewhere in 0.81+
+diff --git a/node_modules/react-native/Libraries/ReactPrivate/ReactNativePrivateInterface.js b/node_modules/react-native/Libraries/ReactPrivate/ReactNativePrivateInterface.js
+new file mode 100644
+--- /dev/null
++++ b/node_modules/react-native/Libraries/ReactPrivate/ReactNativePrivateInterface.js
+@@ -0,0 +1,35 @@
++/**
++ * Copyright (c) Meta Platforms, Inc. and affiliates.
++ *
++ * This source code is licensed under the MIT license found in the
++ * LICENSE file in the root directory of this source tree.
++ *
++ * Compatibility shim for react-native 0.81+ which removed this file.
++ * Re-exports the necessary internals from their new locations.
++ */
++
++'use strict';
++
++export {default as BatchedBridge} from '../BatchedBridge/BatchedBridge';
++export {default as deepDiffer} from '../Utilities/differ/deepDiffer';
++export {default as deepFreezeAndThrowOnMutationInDev} from '../Utilities/deepFreezeAndThrowOnMutationInDev';
++export {default as flattenStyle} from '../StyleSheet/flattenStyle';
++export {default as RCTEventEmitter} from '../EventEmitter/RCTEventEmitter';
++export {default as TextInputState} from '../Components/TextInput/TextInputState';
++export {default as UIManager} from '../ReactNative/UIManager';
++export {default as RawEventEmitter} from '../Core/RawEventEmitter';
++export {default as ReactFiberErrorDialog} from '../Core/ReactFiberErrorDialog';
++export {default as legacySendAccessibilityEvent} from '../Components/AccessibilityInfo/legacySendAccessibilityEvent';
++export {
++  createPublicInstance,
++  createPublicRootInstance,
++  createPublicTextInstance,
++  getNativeTagFromPublicInstance,
++  getNodeFromPublicInstance,
++  getInternalInstanceHandleFromPublicInstance,
++} from '../ReactNative/ReactFabricPublicInstance/ReactFabricPublicInstance';
++
++import * as ReactNativeViewConfigRegistry from '../Renderer/shims/ReactNativeViewConfigRegistry';
++export {ReactNativeViewConfigRegistry};
